@@ -1,0 +1,23 @@
+<svg preserveAspectRatio="none" width="100%" height="100%" overflow="visible" style="display: block;" viewBox="0 0 168 140" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Frame 18" clip-path="url(#clip0_0_15)">
+<rect id="Rectangle 15" x="53.8111" y="41.2917" width="102.892" height="96.1446" rx="8" transform="rotate(-7.7118 53.8111 41.2917)" fill="var(--fill-0, black)" fill-opacity="0.1"/>
+<rect id="Rectangle 16" x="96.3547" y="70" width="43.8554" height="3.37349" transform="rotate(-6.60108 96.3547 70)" fill="var(--fill-0, white)"/>
+<rect id="Rectangle 17" x="98.9998" y="88.5131" width="43.8554" height="3.37349" transform="rotate(-6.60108 98.9998 88.5131)" fill="var(--fill-0, white)"/>
+<g id="Rectangle 14">
+<rect x="8.19348" y="6.63561" width="102.892" height="96.1446" rx="8" transform="rotate(4.88997 8.19348 6.63561)" fill="var(--fill-0, #F8F8F8)"/>
+<rect x="10.0157" y="8.79881" width="98.8916" height="92.1446" rx="6" transform="rotate(4.88997 10.0157 8.79881)" stroke="var(--stroke-0, black)" stroke-opacity="0.65" stroke-width="4"/>
+</g>
+<g id="Ellipse 6">
+<ellipse cx="63.161" cy="104.248" rx="26.9879" ry="26.988" transform="rotate(-19.1788 63.161 104.248)" fill="var(--fill-0, #D0D0D0)" fill-opacity="0.6"/>
+<path d="M55.1166 81.1187C67.8902 76.6759 81.8467 83.4297 86.2896 96.2033C90.7324 108.977 83.9793 122.933 71.2059 127.376C58.4323 131.819 44.4754 125.066 40.0323 112.293C35.5893 99.5189 42.3429 85.5616 55.1166 81.1187Z" stroke="var(--stroke-0, black)" stroke-opacity="0.65" stroke-width="5"/>
+</g>
+<path id="Vector 11" d="M107.332 127.594L84.899 115.573" stroke="var(--stroke-0, black)" stroke-opacity="0.65" stroke-width="5"/>
+<path id="Vector 5" d="M67.7803 94.4016L57.2608 113.715" stroke="var(--stroke-0, black)" stroke-opacity="0.65" stroke-width="4"/>
+<path id="Vector 6" d="M53.9718 97.9766L72.5421 109.759" stroke="var(--stroke-0, black)" stroke-opacity="0.65" stroke-width="4"/>
+</g>
+<defs>
+<clipPath id="clip0_0_15">
+<rect width="168" height="140" fill="white"/>
+</clipPath>
+</defs>
+</svg>

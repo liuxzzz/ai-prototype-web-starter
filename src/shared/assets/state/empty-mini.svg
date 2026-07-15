@@ -1,0 +1,18 @@
+<svg preserveAspectRatio="none" width="100%" height="100%" overflow="visible" style="display: block;" viewBox="0 0 48 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Frame 2036083686" clip-path="url(#clip0_0_6)">
+<rect id="Rectangle 8" x="19.3745" y="14.2593" width="27.4699" height="22.6506" rx="2" transform="rotate(-2.27519 19.3745 14.2593)" fill="var(--fill-0, black)" fill-opacity="0.1"/>
+<g id="Rectangle 7">
+<path d="M0.221352 10.3252C0.0985903 9.22751 0.888955 8.23811 1.98668 8.11535L11.8874 7.00813C12.5842 6.9302 13.271 7.22288 13.6974 7.77951L16.8038 11.8348C17.2302 12.3914 17.917 12.6841 18.6138 12.6062L32.2388 11.0824C33.3365 10.9597 34.3259 11.75 34.4487 12.8478L36.5164 31.3373C36.6392 32.435 35.8488 33.4244 34.7511 33.5471L5.20036 36.8519C4.10263 36.9746 3.11323 36.1843 2.99047 35.0865L0.221352 10.3252Z" fill="var(--fill-0, #F8F8F8)"/>
+<path d="M2.07004 8.8607L11.9712 7.75343C12.4065 7.70492 12.8357 7.88758 13.1021 8.23522L16.2088 12.291C16.7951 13.0562 17.7395 13.4582 18.6975 13.3511L32.3225 11.8274C33.0083 11.7509 33.6268 12.245 33.7037 12.9307L35.7715 31.4209C35.848 32.1067 35.3539 32.7252 34.6682 32.8021L5.11704 36.1069C4.43108 36.1836 3.81276 35.6894 3.73586 35.0035L0.966705 10.2419C0.88998 9.55581 1.38396 8.93743 2.07004 8.8607Z" stroke="var(--stroke-0, black)" stroke-opacity="0.65" stroke-width="1.5"/>
+</g>
+<rect id="Rectangle 9" x="5.07345" y="19.0685" width="22.1687" height="1.5" transform="rotate(-6.56528 5.07345 19.0685)" fill="var(--fill-0, black)" fill-opacity="0.65"/>
+<path id="Vector 231" d="M33.4342 2.6009L35.7111 7.77529" stroke="var(--stroke-0, black)" stroke-opacity="0.65" stroke-width="1.5"/>
+<path id="Vector 232" d="M39.9301 2.4404L38.6036 7.93574" stroke="var(--stroke-0, black)" stroke-opacity="0.65" stroke-width="1.5"/>
+<path id="Vector 233" d="M46.5457 4.96823L41.8859 8.16892" stroke="var(--stroke-0, black)" stroke-opacity="0.65" stroke-width="1.5"/>
+</g>
+<defs>
+<clipPath id="clip0_0_6">
+<rect width="48" height="40" fill="white"/>
+</clipPath>
+</defs>
+</svg>

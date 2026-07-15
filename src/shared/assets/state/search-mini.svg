@@ -1,0 +1,18 @@
+<svg preserveAspectRatio="none" width="100%" height="100%" overflow="visible" style="display: block;" viewBox="0 0 50.1008 39.9999" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Group 1410149784">
+<rect id="Rectangle 15" x="14.7401" y="10.669" width="31.6755" height="29.5986" rx="2" transform="rotate(-7.71183 14.7401 10.669)" fill="var(--fill-0, black)" fill-opacity="0.1"/>
+<rect id="Rectangle 16" x="27.8417" y="19.507" width="13.4047" height="1.29818" transform="rotate(-6.6011 27.8417 19.507)" fill="var(--fill-0, #FDF6F6)"/>
+<rect id="Rectangle 17" x="28.6552" y="25.425" width="13.4047" height="1.29818" transform="rotate(-6.6011 28.6552 25.425)" fill="var(--fill-0, #FDF6F6)"/>
+<g id="Rectangle 14">
+<rect x="2.52322" width="31.6755" height="29.5986" rx="2" transform="rotate(4.88998 2.52322 0)" fill="var(--fill-0, #F8F8F8)"/>
+<rect x="3.20656" y="0.811202" width="30.1755" height="28.0986" rx="1.25" transform="rotate(4.88998 3.20656 0.811202)" stroke="var(--stroke-0, black)" stroke-opacity="0.65" stroke-width="1.5"/>
+</g>
+<g id="Ellipse 6">
+<ellipse cx="19.8954" cy="26.408" rx="9.40373" ry="9.40377" transform="rotate(-2.13237 19.8954 26.408)" fill="var(--fill-0, #D0D0D0)" fill-opacity="0.6"/>
+<path d="M19.5823 18.0101C24.2202 17.8374 28.1205 21.457 28.2934 26.0949C28.4661 30.733 24.8457 34.6334 20.2076 34.8061C15.5698 34.9785 11.6701 31.3582 11.4974 26.7203C11.325 22.0825 14.9446 18.183 19.5823 18.0101Z" stroke="var(--stroke-0, black)" stroke-opacity="0.65" stroke-width="2"/>
+</g>
+<path id="Vector 11" d="M25.2157 31.4771L32.4403 37.4432" stroke="var(--stroke-0, black)" stroke-opacity="0.65" stroke-width="2"/>
+<path id="Vector 5" d="M21.543 23.1545L17.9625 29.7342" stroke="var(--stroke-0, black)" stroke-opacity="0.65" stroke-width="1.5"/>
+<path id="Vector 6" d="M16.7333 24.4004L23.0569 28.4159" stroke="var(--stroke-0, black)" stroke-opacity="0.65" stroke-width="1.5"/>
+</g>
+</svg>

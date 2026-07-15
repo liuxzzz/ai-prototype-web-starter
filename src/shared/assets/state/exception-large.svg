@@ -1,0 +1,21 @@
+<svg preserveAspectRatio="none" width="100%" height="100%" overflow="visible" style="display: block;" viewBox="0 0 168 140" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Frame 19" clip-path="url(#clip0_0_15)">
+<rect id="Rectangle 8" x="64.4253" y="37.6886" width="104.659" height="89.7836" rx="8" transform="rotate(3.24584 64.4253 37.6886)" fill="var(--fill-0, black)" fill-opacity="0.1"/>
+<g id="Rectangle 7">
+<path d="M7.42847 23.5943C7.13276 19.1859 10.4667 15.3725 14.8751 15.0768L51.4191 12.6255C54.1761 12.4406 56.8333 13.6914 58.4475 15.9341L69.0093 30.6078C70.6235 32.8504 73.2807 34.1013 76.0377 33.9164L126.596 30.525C131.004 30.2293 134.817 33.5633 135.113 37.9716L139.53 103.815C139.826 108.223 136.492 112.037 132.083 112.333L21.8947 119.724C17.4864 120.02 13.6729 116.686 13.3772 112.277L7.42847 23.5943Z" fill="var(--fill-0, #F8F8F8)"/>
+<path d="M15.0091 17.0723L51.553 14.621C53.6207 14.4823 55.614 15.4209 56.8247 17.1029L67.3861 31.7765C69.4039 34.5797 72.7257 36.1428 76.1718 35.9117L126.729 32.5203C130.035 32.2986 132.895 34.7991 133.117 38.1053L137.534 103.949C137.756 107.255 135.255 110.115 131.949 110.337L21.761 117.728C18.4547 117.95 15.5947 115.449 15.3729 112.143L9.42415 23.4605C9.20237 20.1542 11.7028 17.2941 15.0091 17.0723Z" stroke="var(--stroke-0, black)" stroke-opacity="0.65" stroke-width="4"/>
+</g>
+<path id="Vector 2" d="M103.013 111.203C142.214 86.2643 166.148 87.4999 150.058 106.775C140.207 118.578 134.115 95.8252 166.622 86.0307" stroke="var(--stroke-0, black)" stroke-opacity="0.65" stroke-width="5.06754"/>
+<rect id="Rectangle 9" x="23.5414" y="52.8481" width="79.3914" height="4" transform="rotate(-4.02185 23.5414 52.8481)" fill="var(--fill-0, black)" fill-opacity="0.65"/>
+<g id="Group 3">
+<circle id="Ellipse 1" cx="55.7422" cy="110.538" r="20.2702" fill="var(--fill-0, black)" fill-opacity="0.65"/>
+<path id="Vector 5" d="M62.7483 100.349L49.681 120.9" stroke="var(--stroke-0, #F1F1F1)" stroke-width="4"/>
+<path id="Vector 6" d="M46.8631 103.327L66.4882 117.749" stroke="var(--stroke-0, #F1F1F1)" stroke-width="4"/>
+</g>
+</g>
+<defs>
+<clipPath id="clip0_0_15">
+<rect width="168" height="140" fill="white"/>
+</clipPath>
+</defs>
+</svg>
