@@ -62,23 +62,36 @@ function Button({
      */
     loading?: boolean
   }) {
-  const Comp = asChild ? Slot.Root : 'button'
-  const showLoading = loading && !asChild
+  const styles = cn(buttonVariants({ variant, size, className }))
+
+  if (asChild) {
+    return (
+      <Slot.Root
+        data-slot="button"
+        data-variant={variant}
+        data-size={size}
+        className={styles}
+        {...props}
+      >
+        {children}
+      </Slot.Root>
+    )
+  }
 
   return (
-    <Comp
+    <button
       data-slot="button"
       data-variant={variant}
       data-size={size}
-      data-loading={showLoading || undefined}
-      aria-busy={showLoading || undefined}
-      disabled={asChild ? disabled : disabled || loading}
-      className={cn(buttonVariants({ variant, size, className }))}
+      data-loading={loading || undefined}
+      aria-busy={loading || undefined}
+      disabled={disabled || loading}
+      className={styles}
       {...props}
     >
-      {showLoading && <Loader2 className="animate-spin" data-icon="inline-start" />}
+      {loading && <Loader2 className="animate-spin" data-icon="inline-start" />}
       {children}
-    </Comp>
+    </button>
   )
 }
 
