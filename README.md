@@ -30,6 +30,14 @@ pnpm test
 pnpm build
 ```
 
+## AI Skills
+
+项目内置 `react-design`、`react-patterns` 两个 React 规范 Skill：
+
+- Codex 从 `.agents/skills/` 自动发现，使用 `$react-design`、`$react-patterns` 调用。
+- Claude Code 从 `.claude/skills/` 自动发现，使用 `/react-design`、`/react-patterns` 调用。
+- `.agents/skills/` 是编辑源；修改后运行 `pnpm skills:sync` 同步 Claude 副本，提交前运行 `pnpm skills:check` 防止两端漂移。
+
 详细分层与 AI 提示词建议见 [docs/architecture.md](docs/architecture.md)，给 AI 的仓库约束见 [AGENTS.md](AGENTS.md)。
 
 ## 设计原则

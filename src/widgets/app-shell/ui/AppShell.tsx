@@ -1,11 +1,13 @@
 import type { PropsWithChildren } from 'react'
-import { Blocks, House, type LucideIcon } from 'lucide-react'
+import { Balloon, Book, Cone, Smile, type LucideIcon } from 'lucide-react'
 import { NavLink } from 'react-router-dom'
 import { cn } from '@/shared/lib/cn'
 
 const navigation: Array<{ label: string; to: string; icon: LucideIcon; end?: boolean }> = [
-  { label: '首页', to: '/', icon: House, end: true },
-  { label: '组件', to: '/components', icon: Blocks },
+  { label: '模板', to: '/', icon: Cone, end: true },
+  { label: '作品', to: '/works', icon: Book },
+  { label: '角色', to: '/talents', icon: Smile },
+  { label: '个人', to: '/me', icon: Balloon },
 ]
 
 function BrandMark() {
