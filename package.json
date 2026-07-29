@@ -12,6 +12,8 @@
     "dev": "vite --host 0.0.0.0",
     "build": "tsc -b && vite build",
     "preview": "vite preview",
+    "ui:skills": "npx --yes ui-skills",
+    "design:check": "npx --yes @google/design.md lint DESIGN.md && npx --yes @google/design.md export --format css-tailwind DESIGN.md",
     "skills:sync": "node scripts/sync-agent-skills.mjs",
     "skills:check": "node scripts/sync-agent-skills.mjs --check",
     "typecheck": "tsc --noEmit",

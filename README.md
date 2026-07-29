@@ -24,6 +24,8 @@ pnpm dev
 ## 常用命令
 
 ```bash
+pnpm ui:skills start
+pnpm design:check
 pnpm typecheck
 pnpm lint
 pnpm test
@@ -32,13 +34,14 @@ pnpm build
 
 ## AI Skills
 
-项目内置 `react-design`、`react-patterns` 两个 React 规范 Skill：
+项目内置 `ui-skills-root`、`react-design`、`react-patterns` 三个项目级 Skill：
 
-- Codex 从 `.agents/skills/` 自动发现，使用 `$react-design`、`$react-patterns` 调用。
-- Claude Code 从 `.claude/skills/` 自动发现，使用 `/react-design`、`/react-patterns` 调用。
-- `.agents/skills/` 是编辑源；修改后运行 `pnpm skills:sync` 同步 Claude 副本，提交前运行 `pnpm skills:check` 防止两端漂移。
+- `ui-skills-root` 按任务主题路由到 [UI Skills](https://www.ui-skills.com/) 中最小可用的设计上下文；运行 `pnpm ui:skills start` 开始。
+- Codex 从 `.agents/skills/` 自动发现项目 Skill；Claude Code 从 `.claude/skills/` 自动发现同步副本。
+- `.agents/skills/` 是编辑源；新增或更新 Skill 后运行 `pnpm skills:sync`，提交前运行 `pnpm skills:check` 防止两端漂移。
+- `skills-lock.json` 锁定从 UI Skills 安装的根路由 Skill；更新时运行 `npx skills update ui-skills-root --project --yes`，随后重新同步。
 
-详细分层与 AI 提示词建议见 [docs/architecture.md](docs/architecture.md)，给 AI 的仓库约束见 [AGENTS.md](AGENTS.md)。
+完整 UI 设计闭环见 [docs/ui-design-workflow.md](docs/ui-design-workflow.md)，持久化设计契约见 [DESIGN.md](DESIGN.md)。详细分层与 AI 提示词建议见 [docs/architecture.md](docs/architecture.md)，给 AI 的仓库约束见 [AGENTS.md](AGENTS.md)。
 
 ## 设计原则
 

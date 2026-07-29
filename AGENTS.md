@@ -39,8 +39,10 @@
 
 ## UI 与设计
 
+- 任何 UI 任务开始前先运行 `pnpm ui:skills start`，再按目标执行 `pnpm ui:skills list --category <category>`，最后用 `pnpm ui:skills get <slug>` 只加载最相关的 Skill。通常选 1 个，确有两个独立设计角度时选 2 个，最多 3 个。
+- 实现前读取根目录 `DESIGN.md`，并检查 `/components` 展厅、`src/shared/ui` 和 `src/shared/config/design-tokens.ts` 中已有的设计证据；任务目标不清楚时只追问一个关键问题。
 - 控件优先使用 `src/shared/ui`，缺少时用 `pnpm dlx shadcn@latest add <name>` 安装。
-- 色值、字号、圆角、阴影、间距、断点和动效只在 `src/shared/config/design-tokens.ts` 定义，页面消费语义 Tailwind 类。
+- 运行时代码中的色值、字号、圆角、阴影、间距、断点和动效只在 `src/shared/config/design-tokens.ts` 定义，页面消费语义 Tailwind 类；设计契约同步记录在 `DESIGN.md`。
 - 逻辑复杂的组件应把状态和动作提取到 Hook；一个组件只承担一个清晰职责。
 - 动画必须尊重 reduced motion，优先只改变 transform 和 opacity。
 
@@ -57,4 +59,5 @@
 - 同一 SPA 必须覆盖 PC、Pad 和移动 H5。
 - 优先使用流式布局与 `pad`、`pad-lg`、`pc`、`pc-lg` 语义断点。
 - 完成改动后运行 `pnpm typecheck && pnpm lint && pnpm test && pnpm build`。
+- 修改设计系统或 `DESIGN.md` 后额外运行 `pnpm design:check`。
 - 布局改动需实际检查 1440×900、834×1194、390×844 三档视口。

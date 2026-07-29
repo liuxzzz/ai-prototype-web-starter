@@ -2,11 +2,19 @@ import { cp, mkdir, readdir, readFile, rm } from 'node:fs/promises'
 import { dirname, relative, resolve } from 'node:path'
 import { fileURLToPath } from 'node:url'
 
-const SHARED_SKILLS = ['react-design', 'react-patterns']
 const projectRoot = resolve(dirname(fileURLToPath(import.meta.url)), '..')
 const sourceRoot = resolve(projectRoot, '.agents/skills')
 const claudeRoot = resolve(projectRoot, '.claude/skills')
 const checkOnly = process.argv.includes('--check')
+
+async function listSkillNames() {
+  const entries = await readdir(sourceRoot, { withFileTypes: true })
+
+  return entries
+    .filter((entry) => entry.isDirectory())
+    .map((entry) => entry.name)
+    .sort()
+}
 
 async function listFiles(root, directory = root) {
   const entries = await readdir(directory, { withFileTypes: true })
@@ -56,7 +64,7 @@ async function directoriesMatch(source, target) {
 
 await mkdir(claudeRoot, { recursive: true })
 
-for (const skillName of SHARED_SKILLS) {
+for (const skillName of await listSkillNames()) {
   const source = resolve(sourceRoot, skillName)
   const target = resolve(claudeRoot, skillName)
 
